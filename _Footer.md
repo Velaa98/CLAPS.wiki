@@ -1,1 +1,0 @@
-José Manuel Vela Fernández
