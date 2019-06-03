@@ -1,0 +1,6 @@
+* [Inicio](https://github.com/Velaa98/CLAPS/wiki/Home)
+* [Conceptos](https://github.com/Velaa98/CLAPS/wiki/Conceptos)
+  * [uno](https://github.com/Velaa98/CLAPS/wiki/Conceptos/1)
+* [Instalación](https://github.com/Velaa98/CLAPS/wiki/Installation)
+* [Trabajo Futuro](https://github.com/Velaa98/CLAPS/wiki/TrabajoFuturo)
+* [Conclusiones](https://github.com/Velaa98/CLAPS/wiki/Conclusiones)
