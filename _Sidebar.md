@@ -1,4 +1,4 @@
-* [Inicio](https://github.com/Velaa98/CLAPS/wiki/Home)
+* [Inicio](https://github.com/Velaa98/CLAPS/wiki)
 * [Conceptos](https://github.com/Velaa98/CLAPS/wiki/Conceptos)
   * [uno](https://github.com/Velaa98/CLAPS/wiki/Conceptos/1)
 * [Instalación](https://github.com/Velaa98/CLAPS/wiki/Installation)
