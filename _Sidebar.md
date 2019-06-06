@@ -1,5 +1,5 @@
 - [Inicio](https://github.com/Velaa98/CLAPS/wiki)
-- [Introducción](Introducción.md)
+- [Introducción](Introducción)
   - [Objetivos](Introducción.md/#Objetivos)
   - [¿Cómo funciona?]()
   - [¿Es para todos?]()
