@@ -1,8 +1,8 @@
 En el repositorio se encuentra una rama para cada una de las versiones por las que ha pasado el proyecto, además están las siguientes ramas:
 
-- [stable](): Última versión terminada.
-- [upcoming](): Versión actual en desarrollo.
-- [testing](): Pruebas varias con algunos recursos.
+- [stable](https://github.com/Velaa98/CLAPS): Última versión terminada.
+- [upcoming](https://github.com/Velaa98/CLAPS/tree/v0.5): Versión actual en desarrollo.
+- [testing](https://github.com/Velaa98/CLAPS/tree/testing): Pruebas varias con algunos recursos.
 
 En la siguiente tabla dejo los principales cambios y características entre versiones:
 
