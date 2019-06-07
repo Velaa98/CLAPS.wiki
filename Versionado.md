@@ -10,6 +10,6 @@ En la siguiente tabla dejo los principales cambios y características entre vers
 | :-----: | :---------- |
 |   0.5   | Primera versión documentada |
 |   0.4   | Primera versión funcional |
-|   0.3   | Actualización de la v1 de Azure Functions a la v2 |
-|   0.2   | Basado en SLAPS, probando Azure Functions |
+|   0.3   | Actualización de la v1 de Azure Functions a la v2 en PS |
+|   0.2   | Basado en SLAPS, probando Azure Functions con PS |
 |   0.1   | Pruebas con la API de Microsoft Graph |
