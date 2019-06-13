@@ -1,0 +1,3 @@
+## Funcionamiento interno
+
+## Componentes
