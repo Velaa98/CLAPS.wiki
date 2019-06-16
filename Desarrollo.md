@@ -14,6 +14,10 @@ Para la API de Microsoft Graph como tipo "Permisos de la aplicación":
 Para la API de Azure Key Vault como tipo "Permisos delegados":
 - user_impersonation
 
+Para poder usar la aplicación desde las funciones será necesario generar un secreto de aplicación, para ello desde la sección "Administrar - Certficados y secretos", añadimos un "Nuevo secreto de cliente" el cual debemos guardar puesto que posteriormente no podremos volver a consultarlo.
+
+> Nota: Si el secreto contiene caracteres especiales será necesario codificarlo para evitar problemas. [Ejemplo](https://github.com/microsoftgraph/msgraph-training-authentication/pull/8/files)
+
 
 ## Creación de la instancia de funciones
 Desde el portal de azure en el recurso "Function App" podemos crear una nueva instancia de funciones con las siguientes características:
@@ -88,3 +92,14 @@ Esta vez lo sustituimos por el de la [función para descifrar](https://raw.githu
 
 ## Configuración de las funciones
 Deberemos rellenar las variables con los valores del entorno donde se está implantando CLAPS.
+
+| Variable | Valor |
+| :------: | :---- |
+| $KeyVaultName | Nombre del almacén de claves |
+| $KeyVaultKeyName | Nombre de la clave para cifrar |
+| $KeyVaultKeyVersion | Versión a usar de la clave para cifrar |
+| $AlgEncrypt | [Algoritmo de cifrado](https://docs.microsoft.com/en-us/rest/api/keyvault/encrypt/encrypt#jsonwebkeyencryptionalgorithm) |
+| $ClapsExtensionName | Nombre para la extensión de claps, (inmutable una vez establecido) |
+| TenantId | Identificador del tenant donde se va a implantar CLAPS |
+| AppId | Identificador de la aplicación creada en AAD |
+| AppSecret | Secreto de la aplicación creada en AAD |
