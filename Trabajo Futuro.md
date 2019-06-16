@@ -1,4 +1,5 @@
-CLAPS es un proyecto muy extenso para el cual quedan muchas cosas por hacer. Si bien se ha llegado a una versión "funcional", quedan muchos aspectos que pulir.
+CLAPS es un proyecto muy extenso para el cual quedan muchas cosas por hacer. Si bien se ha llegado a una versión "funcional", quedan muchos aspectos que pulir en cuanto a seguridad, integridad de datos para que sea totalmente fiable y no sea posible perder el acceso al sid500 del equipo, y muchas funcionalidades.
+
 
 ## Integridad de los datos
 - No hay comprobaciones para asegurar la integridad de los datos, si se actualizan las credenciales almacenadas en la extensión de dispositivo y el cliente no cambia las credenciales, se pierde el acceso.
