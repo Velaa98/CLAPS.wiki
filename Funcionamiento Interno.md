@@ -1,4 +1,4 @@
-El funcionamiento de CLAPS se basa casi en su totalidad en el uso de los servicios de Azure con el fin de que sea lo más transparente posible para los usuarios que hagan uso de CLAPS en sus equipos.
+El funcionamiento de CLAPS se basa casi en su totalidad en el uso de los servicios de Azure con el fin de que sea lo más transparente posible para los usuarios.
 
 
 ## Componentes
