@@ -1,4 +1,5 @@
 - [Identificación del Administrador Local](https://docs.microsoft.com/en-us/windows/security/identity-protection/access-control/security-identifiers)
+- [Generar contraseñas aleatoreas](https://docs.microsoft.com/es-es/dotnet/api/system.web.security.membership.generatepassword?view=netframework-4.8)
 - [Identidades Administradas](https://docs.microsoft.com/es-es/azure/active-directory/managed-identities-azure-resources/)
 - [Servicios de Azure que admiten Identidades Administradas](https://docs.microsoft.com/en-us/azure/active-directory/managed-identities-azure-resources/services-support-managed-identities#azure-key-vault)
 - [Permitiendo el acceso de una identidad administrada a un recurso de Azure](https://docs.microsoft.com/es-es/azure/active-directory/managed-identities-azure-resources/howto-assign-access-portal)
