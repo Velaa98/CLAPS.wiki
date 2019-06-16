@@ -58,7 +58,7 @@ Desde la sección "Control de acceso (IAM)" del almacén que acabamos de crear c
 
 - Rol: Propietario
 - Asignar acceso a: Function App
-- Nombre de la instancia que hemos creado.
+- Nombre de la instancia que hemos creado.5
 
 
 
@@ -86,7 +86,5 @@ Esta vez lo sustituimos por el de la [función para descifrar](https://raw.githu
 
 
 
-## Configuración de FunctionEncrypt.ps1
-
-
-## Configuración de FunctionDecrypt.ps1
+## Configuración de las funciones
+Deberemos rellenar las variables con los valores del entorno donde se está implantando CLAPS.
