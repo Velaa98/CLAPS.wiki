@@ -7,15 +7,15 @@ El funcionamiento es simple, gracias a un agente instalado en cada uno de los eq
 SLAPS (Serverless Administrator Password Solution) es una solución creada por [John Seerden](https://www.srdn.io/about/) como alternativa a LAPS si nos encontramos en un entorno en la nube. Es una muy buena iniciatiba pero que a día de hoy su desarrollo no continua, a pesar de ello ha servido para realizar pruebas en las primeras versiones de CLAPS. 
 
 ## LAPS vs SLAPS/CLAPS
-LAPS está pensado para trabajar en local con Active Directory a diferencia de SLAPS o CLAPS, que están pensados para trabajar en la nube con Azure Active Directory. Debido al funcionamiento de AD y ADD, no es posible implementar LAPS en la nube sin hacer modificaciones en su funcionamiento. Por ende a pesar de tener los mismos objetivos y querer solucionar el mismo problema, las diferencias radican en el entorno empresarial para el cual están desarrolladas y su funcionamiento interno.
+LAPS está pensado para trabajar en local con Active Directory a diferencia de SLAPS o CLAPS, que están pensados para trabajar en la nube con Azure Active Directory. Debido al funcionamiento de [AD](#active-directory) y [ADD](#azure-active-directory), no es posible implementar LAPS en la nube sin hacer modificaciones en su funcionamiento. Por ende a pesar de tener los mismos objetivos y querer solucionar el mismo problema, las diferencias radican en el entorno empresarial para el cual están desarrolladas y su funcionamiento interno.
 
 
 ## SLAPS vs CLAPS
 Ambas soluciones tienen el mismo objetivo y hacen uso de los mismos servicios de Azure, sin embargo el funcionamiento interno de cada una de ellas es diferente. Una gran diferencia a tener en cuenta es el lugar donde se almacenan las claves y como, ya que si un atacante consigue acceso a dicho almacén tendría a su disposición todas las credenciales, si estás están cifradas le quedaría una capa de seguridad que superar.
 
-En el caso de SLAPS usa como almacén de claves los secretos de Azure Key Vault, esto aumenta el coste final si implementamos SLAPS ya que cuando hacemos uso de Key Vault pagamos por cada recurso que almacemos, en esta ocasión deberíamos pagar por cada una de las credenciales almacenadas además de las operaciones que se hagan con estas como son las actualizaciones o las consultas cuando se quiera hacer uso de las credenciales.
+En el caso de SLAPS usa como almacén de claves los secretos de [Azure Key Vault](#azure-key-vault), esto aumenta el coste final si implementamos SLAPS ya que cuando hacemos uso de Key Vault pagamos por cada recurso que almacemos, en esta ocasión deberíamos pagar por cada una de las credenciales almacenadas además de las operaciones que se hagan con estas como son las actualizaciones o las consultas cuando se quiera hacer uso de las credenciales.
 
-En CLAPS esto se ha solucionado usando como almacén de claves el propio AAD, el cual en un entorno empresarial ya está pagado y por ende aprovecha mejor el recurso contratado. Key Vault queda exclusivamente reservado para almacenar pares de claves con las cuales se cifraran cada una de las credenciales, aportando un nivel extra de seguridad.
+En CLAPS esto se ha solucionado usando como almacén de claves el propio [ADD](#azure-active-directory), el cual en un entorno empresarial ya está pagado y por ende aprovecha mejor el recurso contratado. Key Vault queda exclusivamente reservado para almacenar pares de claves con las cuales se cifraran cada una de las credenciales, aportando un nivel extra de seguridad.
 
 
 ## Active Directory
@@ -24,7 +24,7 @@ Es el servicio que aporta Microsoft para gestionar sus entornos empresariales. D
 
 ## Azure Active Directory
 Es un servicio que aporta Microsoft para gestionar sus entornos empresariales pero en está ocasión está enfocado al mercado actual haciendo posible su uso en pequeñas y grandes empresas ya que no necesita un desembolso inicial por la inexistencia de infraestructura a diferencia de AD.
-
+Al igual que AD, todos los recursos que lo forman corresponden a objectos, para trabajar con ellos se hace mediante la [API de Microsoft Graph](#microsoft-graph).
 
 ## Azure Functions
 Es un servicio de Azure que nos permite ejecutar código de diversos lenguajes de programación en respuesta a determinados eventos sin necesidad de tener la infraestructura que ello implicaría. En otras palabras, lo que se conoce como Serverless. Gracias a esto, en CLAPS el cliente no tiene acceso directo en ningún momento a datos sensibles como son las credenciales o las claves de cifrado. 
