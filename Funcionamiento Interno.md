@@ -15,7 +15,7 @@ Envía a la función de azure el DeviceID y las credenciales bajo HTTPS y se que
 ### Función para cifrar y almacenar las credenciales
 Recibe la información del agente y obtiene el token de acceso para trabajar con la API de Microsoft Graph, consulta todos los dispositivos y busca el ObjectID que corresponde al DeviceID recibido, a su vez comprueba que la unión del equipo con AAD es la correcta para poder continuar, ya que si el tipo de unión no permite iniciar sesión en el dispositivo (dispositivos móviles por ejemplo) no nos interesa continuar con el proceso.
 
-Una vez se obtiene el ObjectID se solicita el token de acceso para trabajar con la API de Key Vault, envía a la misma las credenciales que ha recibido del agente para que sean cifradas con el par de claves configurado.
+Una vez se obtiene el ObjectID se solicita el token de acceso para trabajar con la API de Key Vault, codifica las credenciales en claro a Base64 y las envía a Key Vault para que sean cifradas con el par de claves configurado en la función.
 
 En la respuesta de la API de Key Vault vienen las credenciales cifradas y una URL que hace referencia a la clave pública y su versión con la que se ha cifrado. Estos datos son almacenados en una extensión abierta del dispositivo mediante la API de Microsoft Graph.
 
@@ -27,3 +27,6 @@ Es el único método para recuperar las credenciales en claro. Se autentica de f
 
 
 ### Función para descifrar y obtener las credenciales
+Recibe el DeviceID que corresponde al equipo cuyas credenciales se desean recuparar. Obtiene el token de acceso para trabajar con la API de Microsoft Graph y consulta a esta el ObjectID correspondiente al DeviceID y recupera las credenciales cifradas y la url anteriormente mencionada.
+
+Obtiene el token de acceso para trabajar con la API de Key Vault y solicita el descifrado de las credenciales. En la respuesta de la API tenemos las credenciales en Base64, se decodifican a unicode y son devueltas en claro a la aplicación del administrador.
