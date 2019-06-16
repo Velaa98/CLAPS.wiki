@@ -10,6 +10,7 @@ CLAPS es un proyecto muy extenso para el cual quedan muchas cosas por hacer. Si 
 - Las referencias de la clave de cifrado(nombre del almacén de claves, nombre de clave y versión) están configuradas en la función en claro.
 - Siempre se usa la misma clave para cifrar, podrían hacerse grupos de usuarios y para cada uno de ellos usar una clave diferente.
 - Asignar solo los permisos necesarios a la instancia de funciones en el almacén de claves.
+- La aplicación de AAD es la misma para cifrar que para descifrar, habría que ver si es posible y conviene separlo en dos aplicaciones.
 
 ## Funcionalidades
 - Establecer y gestionar la periodicidad del cambio de credenciales.
