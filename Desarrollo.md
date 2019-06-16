@@ -4,6 +4,7 @@ Desde el portal de azure en el servicio "Azure Active Directory" crearemos una n
 - Nombre identificativo.
 - Tipos de cuenta compatibles: Solo las cuentas de este directorio organizativo.
 
+
 ## Configuración de la aplicación en AAD
 Desde el portal de azure en la sección "Permisos de API" de la aplicación que acabamos de crear añadiremos los siguientes permisos para las siguientes APIs:
 
@@ -12,30 +13,6 @@ Para la API de Microsoft Graph como tipo "Permisos de la aplicación":
 
 Para la API de Azure Key Vault como tipo "Permisos delegados":
 - user_impersonation
-
-
-
-
-
-## Creación del almacén de claves
-Desde el portal de azure en el servicio "Almacenes de claves" crearemos un nuevo almacén con las siguientes características:
-
-- Nombre identificativo.
-- Suscripción gratuita (en mi caso).
-- El grupo de recursos será el creado anteriormente para la implementación de CLAPS.
-- La ubicación será la misma que para los demás recursos.
-- Las demás opciones podemos dejarlas por defecto.
-
-## Creación del par de claves
-Desde el almacén creado en la sección de "Claves", generaremos un nuevo par de claves con las siguientes características
-
-- Opción: Generar.
-- Nombre identificativo.
-- Tipo de clave: RSA.
-- Tamaño de la clave RSA: 2048.
-- ¿Está habilitado?: Sí.
-
-## Configuración del almacén de claves.
 
 
 ## Creación de la instancia de funciones
@@ -49,6 +26,42 @@ Desde el portal de azure en el recurso "Function App" podemos crear una nueva in
 - La ubicación será la misma que para los demás recursos.
 - La pila en tiempo de ejecución será PowerShell a pesar de estar en versión preliminar.
 - Para el almacenamiento podemos dejar que se cree como viene marcado por defecto.
+
+
+## Configuración de la instancia de funciones
+Desde la sección "Características de la plataforma" en la instancia que acabamos de crear, en "Redes- Identidad", activamos la identidad "Asignada por el sistema". De este modo estará registrada en AAD y podemos condecerle permisos para acceder al almacén de claves que crearemos posteriormente. 
+
+
+
+## Creación del almacén de claves
+Desde el portal de azure en el servicio "Almacenes de claves" crearemos un nuevo almacén con las siguientes características:
+
+- Nombre identificativo.
+- Suscripción gratuita (en mi caso).
+- El grupo de recursos será el creado anteriormente para la implementación de CLAPS.
+- La ubicación será la misma que para los demás recursos.
+- Las demás opciones podemos dejarlas por defecto.
+
+
+## Creación del par de claves
+Desde el almacén creado en la sección de "Claves", generaremos un nuevo par de claves con las siguientes características
+
+- Opción: Generar.
+- Nombre identificativo.
+- Tipo de clave: RSA.
+- Tamaño de la clave RSA: 2048.
+- ¿Está habilitado?: Sí.
+
+
+## Configuración del almacén de claves.
+Desde la sección "Control de acceso (IAM)" del almacén que acabamos de crear concederemos permisos a la instancia de funciones que creamos anteriormente. Para ello "Agregar una asignación de roles":
+
+- Rol: Propietario
+- Asignar acceso a: Function App
+- Nombre de la instancia que hemos creado.
+
+
+
 
 
 ## Creación de las funciones de CLAPS
@@ -69,6 +82,9 @@ Repetimos el proceso para la función para descrifrar:
 - Nivel de autorización: Function.
 
 Esta vez lo sustituimos por el de la [función para descifrar](https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionDecrypt.ps1).
+
+
+
 
 ## Configuración de FunctionEncrypt.ps1
 
