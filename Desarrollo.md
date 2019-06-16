@@ -76,7 +76,7 @@ Desde la instancia de funciones creada, en el apartado "Funciones" crearemos una
 - Nombre: FunctionEncrypt
 - Nivel de autorización: Function.
 
-Una vez creada sustituimos el código de ejemplo de la función por el de la [función para cifrar y almacenar(https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionEncrypt.ps1).
+Una vez creada sustituimos el código de ejemplo de la función por el de la [función para cifrar y almacenar](https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionEncrypt.ps1).
 
 Repetimos el proceso para la función para descrifrar:
 
