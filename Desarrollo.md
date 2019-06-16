@@ -38,27 +38,26 @@ Desde el portal de azure en el recurso "Function App" podemos crear una nueva in
 - Para el almacenamiento podemos dejar que se cree como viene marcado por defecto.
 
 
-## Creación de FunctionEncrypt.ps1
+## Creación de las funciones de CLAPS
 Desde la instancia de funciones creada, en el apartado "Funciones" crearemos una nueva función con las siguientes características:
 
 - Entorno de desarrollo: En el portal.
 - Plantilla o Tipo de función: Webhook y API o HTTP trigger.
+- Nombre: FunctionEncrypt
 - Nivel de autorización: Function.
 
-Una vez creada sustituimos el código de ejemplo de la función por [este](https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionEncrypt.ps1).
+Una vez creada sustituimos el código de ejemplo de la función por el de la [función para cifrar y almacenar(https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionEncrypt.ps1).
+
+Repetimos el proceso para la función para descrifrar:
+
+- Entorno de desarrollo: En el portal.
+- Plantilla o Tipo de función: Webhook y API o HTTP trigger.
+- Nombre: FunctionDecrypt
+- Nivel de autorización: Function.
+
+Esta vez lo sustituimos por el de la [función para descifrar](https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionDecrypt.ps1).
 
 ## Configuración de FunctionEncrypt.ps1
-
-
-
-## Creación de FunctionDecrypt.ps1
-Desde la instancia de funciones creada, en el apartado "Funciones" crearemos una nueva función con las siguientes características:
-
-- Entorno de desarrollo: En el portal.
-- Plantilla o Tipo de función: Webhook y API o HTTP trigger.
-- Nivel de autorización: Function.
-
-Una vez creada sustituimos el código de ejemplo de la función por [este](https://raw.githubusercontent.com/Velaa98/CLAPS/master/Azure%20Functions/FunctionDecrypt.ps1).
 
 
 ## Configuración de FunctionDecrypt.ps1
