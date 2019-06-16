@@ -94,7 +94,7 @@ Esta vez lo sustituimos por el de la [función para descifrar](https://raw.githu
 Deberemos rellenar las variables con los valores del entorno donde se está implantando CLAPS.
 
 | Variable | Valor |
-| :------: | :---- |
+| :------ | :---- |
 | $KeyVaultName | Nombre del almacén de claves |
 | $KeyVaultKeyName | Nombre de la clave para cifrar |
 | $KeyVaultKeyVersion | Versión a usar de la clave para cifrar |
