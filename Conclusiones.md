@@ -1,0 +1,1 @@
+El lenguaje para su desarrollo ha sido un crontratiempo, ya que en la propia documentación ofical de microsoft aparecen muy pocos ejemplos para powershell, estaban enfocados mayormente para .NET o JavaScript.

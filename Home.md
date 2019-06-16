@@ -1,3 +1,5 @@
+# CLAPS (Cloud Local Administrator Password Solution)
+
 ## Introducción
 En un entorno Windows cuando hablamos de un dominio implicamos la necesidad de un administrador para el mismo, damos por hecho que al ser una cuenta con altos privilegios dentro de la organización debe estar protegida correctamente. Al ser una única cuenta o un número limitado de ellas, no habría gran inconveniente en gestionar credenciales seguras y únicas para cada una de ellas.
 
@@ -16,11 +18,17 @@ Solucionar el problema comentado y por ende aumentar la seguridad del dominio ge
 ## ¿Qué es CLAPS?
 Es mi propuesta para suplir una carencia real y presente en las empresas.
 Es mi propuesta para suplir los objetivos establecidos.
+Y porque surge
 
 Es una solución en la nube para gestionar las credenciales del administrador local de los equipos unidos al dominio.
 CLAPS es posible gracias a algunos de los servicios de Azure como son Azure Key Vault y Azure Functions.
 
 
+## ¿Cuál es el problema?
+
+
+## ¿Cómo lo soluciona?
+Al igual que LAPS, gestiona las credenciales de los administradores locales de los equipos del dominio de forma que solo aquellos usuarios autorizados tendrán acceso a ellas.
 ## ¿Cómo funciona?
 Es posible principalmente gracias a servicios en la nube como Azure Key Vault y Azure Functions.
 Está desarrollado en su totalidad con PowerShell y su código está disponible para todos [aquí](https://github.com/Velaa98/CLAPS/tree/master#versiones)
@@ -35,13 +43,10 @@ No. Sus usos están muy bien delimitados.
 Para aquellas empresas (que disponen)/(hacen uso) de Azure Active Directory y quieren las ventajas de LAPS en la nube.
 
 
-## ¿Cómo lo soluciona?
-Al igual que LAPS, gestiona las credenciales de los administradores locales de los equipos del dominio de forma que solo aquellos usuarios autorizados tendrán acceso a ellas.
 
-
-## ¿Es lo mismo CLAPS y LAPS?
+## ¿Es lo mismo CLAPS que LAPS?
 No. Al igual que Azure Active Directory y Active Directory pueden parecer lo mismo pero no lo son, 
 
 
-## ¿Es lo mismo CLAPS que SLAPS?
+## ¿Y CLAPS que SLAPS?
 No exactamente. Si bien ambos comparten similitudes como el objetivo principal,
