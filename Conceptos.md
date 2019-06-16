@@ -36,6 +36,7 @@ Es un servicio de Azure que proporcina un almacenamiento seguro para pares de cl
 Se trabaja con un ID que corresponde a un par de claves, con este y los permisos adecuados para hacer uso del mismo, mediante la API de Key Vault podemos indicar la acción a realizar (cifrar, descifrar, firmar, etc).
 El par de claves debe además estar configurado correctamente para permitir las acciones deseadas, de lo contrario la API nos devolvería un error.
 
+Cada uno de los recursos que pueden ser almacenados en Key Vault tienen versiones, por lo que no será necesario crear nuevos recursos si queremos cambiar/actualizar un par de claves, simplemente crear una nueva versión y opcionalmente deshabilitar la versión anterior. Las versiones de los recursos pueden tener privilegios diferentes para cifrar, descrifrar, firmar, etc. Además de una fecha de activación y expiración.
 
 ## Microsoft Graph
 Es el mecanismo por el cual podemos trabajar con los datos, su API es el único intermediario que existe para acceder a los datos de AAD. Su funcionamiento se basa en objetos los cuales tienen unas propiedades predefinidas, además de estas podemos añadir adicionalemente unas personalizadas que reciben el nombre de extensiones abiertas.
