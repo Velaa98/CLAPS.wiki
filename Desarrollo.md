@@ -100,6 +100,6 @@ Deberemos rellenar las variables con los valores del entorno donde se está impl
 | $KeyVaultKeyVersion | Versión a usar de la clave para cifrar |
 | $AlgEncrypt | [Algoritmo de cifrado](https://docs.microsoft.com/en-us/rest/api/keyvault/encrypt/encrypt#jsonwebkeyencryptionalgorithm) |
 | $ClapsExtensionName | Nombre para la extensión de claps, (inmutable una vez establecido) |
-| TenantId | Identificador del tenant donde se va a implantar CLAPS |
-| AppId | Identificador de la aplicación creada en AAD |
-| AppSecret | Secreto de la aplicación creada en AAD |
+| $TenantId | Identificador del tenant donde se va a implantar CLAPS |
+| $AppId | Identificador de la aplicación creada en AAD |
+| $AppSecret | Secreto de la aplicación creada en AAD |
