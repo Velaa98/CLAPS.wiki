@@ -12,7 +12,7 @@
 - [¿Cómo funciona?](Funcionamiento%20Interno)
   - [Componentes](Funcionamiento%20Interno/#Componentes)
 - [Desarrollo](Desarrollo)
-- [Trabajo Futuro](TrabajoFuturo)
+- [Trabajo Futuro](Trabajo%20Futuro)
 - [Conclusiones](Conclusiones)
 - [Versionado](Versionado)
 - [Webgrafía](Webgrafía)
