@@ -9,6 +9,7 @@ CLAPS es un proyecto muy extenso para el cual quedan muchas cosas por hacer. Si 
 - Autenticación con el usuario para usar decrypt.ps1.
 - Las referencias de la clave de cifrado(nombre del almacén de claves, nombre de clave y versión) están configuradas en la función en claro.
 - Siempre se usa la misma clave para cifrar, podrían hacerse grupos de usuarios y para cada uno de ellos usar una clave diferente.
+- Asignar solo los permisos necesarios a la instancia de funciones en el almacén de claves.
 
 ## Funcionalidades
 - Establecer y gestionar la periodicidad del cambio de credenciales.
