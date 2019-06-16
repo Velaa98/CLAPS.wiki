@@ -15,7 +15,7 @@ Aumentar la seguridad del dominio evitando la reutilización de credenciales par
 ## ¿Por qué surge?
 CLAPS surge debido a una necesidad real que existe en las empresas actuales. Microsoft hace unos años dio [una solución oficial, LAPS](Conceptos/#laps), pero a día de hoy está algo desactualizada y no suple las necesidades de los entornos empresariales actuales.
 
-Debo mencionar la existencia de otra solución para el problema actual, [SLAPS](Conceptos/slaps), puesto que las primeras versiones de CLAPS fueron basadas en ella. 
+Debo mencionar la existencia de otra solución para el problema actual, [SLAPS](Conceptos/#slaps), puesto que las primeras versiones de CLAPS fueron basadas en ella. 
 
 
 ## ¿Qué es CLAPS?
