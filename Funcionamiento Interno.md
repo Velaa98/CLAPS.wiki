@@ -15,9 +15,15 @@ Envía a la función de azure el DeviceID y las credenciales bajo HTTPS y se que
 ### Función para cifrar y almacenar las credenciales
 Recibe la información del agente y obtiene el token de acceso para trabajar con la API de Microsoft Graph, consulta todos los dispositivos y busca el ObjectID que corresponde al DeviceID recibido, a su vez comprueba que la unión del equipo con AAD es la correcta para poder continuar, ya que si el tipo de unión no permite iniciar sesión en el dispositivo (dispositivos móviles por ejemplo) no nos interesa continuar con el proceso.
 
-Una vez se obtiene el ObjectID se solicita el token de acceso para trabajar con la API de Key Vault, envía a la misma las credenciales que ha recibido del agente [para que sean cifradas con el par de claves configurado](Trabajo%20Futuro).
+Una vez se obtiene el ObjectID se solicita el token de acceso para trabajar con la API de Key Vault, envía a la misma las credenciales que ha recibido del agente para que sean cifradas con el par de claves configurado.
+
+En la respuesta de la API de Key Vault vienen las credenciales cifradas y una URL que hace referencia a la clave pública y su versión con la que se ha cifrado. Estos datos son almacenados en una extensión abierta del dispositivo mediante la API de Microsoft Graph.
+
+Si todo el proceso se ha realizado con éxito se devuelve una confirmación al agente para que cambie las credenciales en local.
+
 
 ### Aplicación del administrador
+Es el único método para recuperar las credenciales en claro. Se autentica de forma transparente para el usuario contra la API de Microsoft Graph y obtiene el token de acceso para trabajar con esta, consulta la lista completa de los DeviceID y el nombre del equipo para que el administrador elija el DeviceID del equipo que quiere recuperar las credenciales y se lo manda a la función para descifrar las credenciales. En cuestión de segundos se devuelve las credenciales en claro para el equipo en cuestión.
 
 
 ### Función para descifrar y obtener las credenciales
