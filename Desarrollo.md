@@ -1,6 +1,19 @@
 ## Creación de la aplicación en AAD
+Desde el portal de azure en el servicio "Azure Active Directory" crearemos una nueva aplicación en la sección "Apps registrations" con las siguientes características:
+
+- Nombre identificativo.
+- Tipos de cuenta compatibles: Solo las cuentas de este directorio organizativo.
 
 ## Configuración de la aplicación en AAD
+Desde el portal de azure en la sección "Permisos de API" de la aplicación que acabamos de crear añadiremos los siguientes permisos para las siguientes APIs:
+
+Para la API de Microsoft Graph como tipo "Permisos de la aplicación":
+- Device.ReadWrite.All
+
+Para la API de Azure Key Vault como tipo "Permisos delegados":
+- user_impersonation
+
+
 
 
 
