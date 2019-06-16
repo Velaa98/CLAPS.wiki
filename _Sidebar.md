@@ -10,7 +10,7 @@
   - [¿Y CLAPS que SLAPS?](https://github.com/Velaa98/CLAPS/wiki/#y-claps-que-slaps)
 - [Conceptos](Conceptos)
 - [¿Cómo funciona?](FuncionamientoInterno)
-  - [Componentes principales](Componentes)
+  - [Componentes](FuncionamientoInterno/#Componentes)
 - [Desarrollo](Desarrollo)
 - [Trabajo Futuro](TrabajoFuturo)
 - [Conclusiones](Conclusiones)
