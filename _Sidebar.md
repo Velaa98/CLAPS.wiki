@@ -11,6 +11,7 @@
 - [Conceptos](Conceptos)
 - [¿Cómo funciona?](Funcionamiento%20Interno)
   - [Componentes](Funcionamiento%20Interno/#Componentes)
+- [Requisitos](Requisitos)
 - [Desarrollo](Desarrollo)
 - [Trabajo Futuro](Trabajo%20Futuro)
 - [Conclusiones](Conclusiones)

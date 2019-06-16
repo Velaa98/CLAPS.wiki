@@ -1,6 +1,7 @@
-requisitos y limitaciones
+Para poder realizar las diferentes pruebas en un entorno controlado, opté por [solicitar una cuenta gratuita de prueba para Azure](https://azure.microsoft.com/en-us/free/?ref=portal), por lo que no tuve que procuparme de permisos ni saldo
 
-- subscripción azure
+En un entorno real para proceder con la implementación de CLAPS es necesario tener permisos para:
 
-- De momento solo se ha contemplado y probado el uso con clientes windows10, llegando a ser posible el uso de clientes windows 7 y linux con algunas modificaciones adicionales.
-
+- Crear aplicaciones en AAD.
+- Crear funciones en Azure Functions.
+- Crear un almacén de claves en Azure Key Vault.
